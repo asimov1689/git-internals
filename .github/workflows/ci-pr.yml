@@ -6,6 +6,9 @@ on:
     types: [completed]
     branches: [ stage-* ]
 
+permissions:
+  contents: read
+
 jobs:
   lint-and-test:
     name: ktlint + build + test
